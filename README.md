@@ -1,5 +1,9 @@
 #  AI Planning with PDDL : Intelligent Agents That Think Before They Act
 
+**[Run the interactive demo ↗](https://myriamlmiii.github.io/myriamlmiii/#blocks)** · [Experiment index](https://github.com/myriamlmiii/myriamlmiii/blob/main/PROJECTS.md)
+
+Can one robotic arm build the target stack? Breadth-first search explores legal pick-up, stack, unstack and put-down transitions. A single gripper can hold only one block. The two-block goal comes from pb0.
+
 [![Java](https://img.shields.io/badge/Java-11+-red?logo=java&logoColor=white)](https://www.oracle.com/java/)
 [![PDDL](https://img.shields.io/badge/PDDL4J-AI%20Planning%20Library-blue)](http://pddl4j.imag.fr/)
 [![Artificial Intelligence](https://img.shields.io/badge/Field-Artificial%20Intelligence-purple)]()
